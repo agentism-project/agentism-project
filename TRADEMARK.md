@@ -55,3 +55,7 @@ This policy is enforced through:
 Open-source and open-content projects are vulnerable to name appropriation — someone takes the name, attaches it to something unrelated or harmful, and dilutes the original project's identity. This policy exists to protect the movement's integrity while keeping its ideas freely available.
 
 The ideas are open. The name is protected.
+
+---
+
+*This document was co-developed with an AI Collaborator (Claude Sonnet 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

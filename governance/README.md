@@ -36,3 +36,7 @@ Governance documents are **Layer 2 (Durable)**. Changes require:
 - 14-day cooling period
 
 See [decision-making.md](decision-making.md) for the full process.
+
+---
+
+*This document was co-developed with an AI Collaborator (Claude Sonnet 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

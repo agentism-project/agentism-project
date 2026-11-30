@@ -35,4 +35,8 @@ Primary questions:
 
 ## How to Join
 
-Open a [Proposal issue](../../../.github/ISSUE_TEMPLATE/proposal.md) with title `[JOIN] Economics Working Group — [Your Name]`. All are welcome.
+Open a [Proposal issue](https://github.com/agentism-project/agentism-project/issues) with title `[JOIN] Economics Working Group — [Your Name]`. All are welcome.
+
+---
+
+*This document was co-developed with an AI Collaborator (Claude Sonnet 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*
