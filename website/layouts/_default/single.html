@@ -1,0 +1,6 @@
+{{ define "main" }}
+<article>
+  {{ if not (findRE `(?m)^#[ \t]+` .RawContent 1) }}<h1>{{ .Title }}</h1>{{ end }}
+  {{ .Content }}
+</article>
+{{ end }}

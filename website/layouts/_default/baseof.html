@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="{{ .Lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ partial "page-title.html" . }} — {{ .Site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ if .Description }}{{ .Description }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="{{ .Site.Home.RelPermalink }}" class="site-title">{{ .Site.Title }}</a>
+      <ul>
+        {{ range .Site.Menus.main }}
+        <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer>
+    <p>
+      Licensed under <a href="{{ .Site.Params.repositoryURL }}/blob/main/LICENSE">MIT</a> (code) and
+      <a href="{{ .Site.Params.repositoryURL }}/blob/main/LICENSE-docs">CC BY-SA 4.0</a> (documents).
+      &nbsp;|&nbsp;
+      <a href="{{ .Site.Params.repositoryURL }}">GitHub</a>
+      &nbsp;|&nbsp;
+      <a href="mailto:{{ .Site.Params.authorEmail }}">Contact</a>
+    </p>
+  </footer>
+</body>
+</html>
+{{- /* The source documents are plain GitHub markdown with no front matter:
+       their title is their first "# Heading". Fall back to the Hugo title. */ -}}
+{{- define "partials/page-title.html" -}}
+{{- $title := .Title -}}
+{{- with findRE `(?m)^#[ \t]+[^\r\n]+` .RawContent 1 -}}
+  {{- $title = replaceRE `^#[ \t]+` "" (index . 0) | plainify -}}
+{{- end -}}
+{{- return $title -}}
+{{- end -}}

@@ -1,16 +1,20 @@
 # =============================================================================
-# Internal / Sensitive — NEVER expose publicly
+# Internal working files — not part of the public repository
 # =============================================================================
 
-# AI agent instruction files (contain business pricing, client templates, internal policies)
+# AI agent instruction files (local tooling configuration)
 AGENTS.md
 CLAUDE.md
+
+# Local git author mapping
+.mailmap
 
 # Internal audit reports
 audits/
 
 # SRS / specification documents (internal planning)
 SRS/
+specs/
 
 # Private project documentation (campaigns, research, planning, drafts)
 private/
@@ -75,3 +79,10 @@ yarn-error.log*
 *.tmp
 *.bak
 *.orig
+
+# =============================================================================
+# Website build output (Hugo)
+# =============================================================================
+website/public/
+website/resources/_gen/
+.hugo_build.lock

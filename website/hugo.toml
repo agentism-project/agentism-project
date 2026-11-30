@@ -1,0 +1,92 @@
+baseURL = "https://agentism-project.github.io/agentism-project/"
+languageCode = "en-us"
+title = "Agentism"
+
+[params]
+  description = "Productive agents for universal human well-being."
+  authorEmail = "agentism.project@gmail.com"
+  repositoryURL = "https://github.com/agentism-project/agentism-project"
+
+# Disable all JavaScript — output must be accessible without JS
+[build]
+  noJSConfigInAssets = true
+
+# Content is sourced from the repository's canonical folders, not duplicated.
+# Each README.md becomes the index page of its section.
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "../content"
+    target = "content"
+  [[module.mounts]]
+    source = "../principles"
+    target = "content/principles"
+    excludeFiles = "README.md"
+  [[module.mounts]]
+    source = "../principles/README.md"
+    target = "content/principles/_index.md"
+  [[module.mounts]]
+    source = "../governance"
+    target = "content/governance"
+    excludeFiles = ["README.md", "**/README.md"]
+  [[module.mounts]]
+    source = "../governance/README.md"
+    target = "content/governance/_index.md"
+  [[module.mounts]]
+    source = "../governance/working-groups/communication/README.md"
+    target = "content/governance/working-groups/communication/_index.md"
+  [[module.mounts]]
+    source = "../governance/working-groups/ecology-and-physical-limits/README.md"
+    target = "content/governance/working-groups/ecology-and-physical-limits/_index.md"
+  [[module.mounts]]
+    source = "../governance/working-groups/economics/README.md"
+    target = "content/governance/working-groups/economics/_index.md"
+  [[module.mounts]]
+    source = "../governance/working-groups/education-and-meaning/README.md"
+    target = "content/governance/working-groups/education-and-meaning/_index.md"
+  [[module.mounts]]
+    source = "../governance/working-groups/governance/README.md"
+    target = "content/governance/working-groups/governance/_index.md"
+  [[module.mounts]]
+    source = "../governance/working-groups/legal-and-regulatory/README.md"
+    target = "content/governance/working-groups/legal-and-regulatory/_index.md"
+  [[module.mounts]]
+    source = "../governance/working-groups/technology/README.md"
+    target = "content/governance/working-groups/technology/_index.md"
+
+# Markup settings
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
+    # Resolve links between markdown files (e.g. "roles.md") to their pages
+    [markup.goldmark.renderHooks.link]
+      enableDefault = true
+
+# Menu — defined manually per Phase 0 scope
+[[menus.main]]
+  name = "Principles"
+  pageRef = "/principles"
+  weight = 10
+
+[[menus.main]]
+  name = "Governance"
+  pageRef = "/governance"
+  weight = 20
+
+[[menus.main]]
+  name = "Glossary"
+  pageRef = "/glossary"
+  weight = 30
+
+[[menus.main]]
+  name = "How to Participate"
+  pageRef = "/guides/how-to-participate"
+  weight = 40
+
+[[menus.main]]
+  name = "GitHub"
+  url = "https://github.com/agentism-project/agentism-project"
+  weight = 50

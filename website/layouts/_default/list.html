@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section>
+  {{ if not (findRE `(?m)^#[ \t]+` .RawContent 1) }}<h1>{{ .Title }}</h1>{{ end }}
+  {{ .Content }}
+  {{ if .Pages }}
+  <ul>
+    {{ range .Pages }}
+    <li><a href="{{ .RelPermalink }}">{{ partial "page-title.html" . }}</a></li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</section>
+{{ end }}
