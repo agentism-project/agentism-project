@@ -58,4 +58,4 @@ The ideas are open. The name is protected.
 
 ---
 
-*This document was co-developed with an AI Collaborator (Claude Sonnet 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*
+*This document was co-developed with an AI Collaborator (Claude Opus 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

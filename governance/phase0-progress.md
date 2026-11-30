@@ -16,7 +16,7 @@ This document tracks progress toward Phase 0 completion. Updated as deliverables
 | 0.2 | Repository restructured to match SRS Section 07.3 | COMPLETE | All directories created, structure matches spec |
 | 0.3 | Core principles published as DRAFT documents | COMPLETE | CP-001–CP-005 all created in `principles/` with FK target summaries |
 | 0.4 | Governance framework published | COMPLETE | roles.md, decision-making.md, proposals/TEMPLATE.md, 7 WG charters, phase0-decisions.md |
-| 0.5 | Hugo website deployed | IN PROGRESS | The site source is complete and builds with all its sections. It deploys once this content is merged into `main` and GitHub Pages is enabled. |
+| 0.5 | Hugo website deployed | COMPLETE | Live at https://agentism-project.github.io/agentism-project/ since 2026-11-30. It is rebuilt when content is merged into `main`. The Lighthouse audit (T048) and the no-CSS/JS check (T049) are still pending. |
 | 0.6 | GitHub community infrastructure established | PARTIAL | Issue templates, PR template, CI workflows, Code of Conduct and CONTRIBUTING.md complete. GitHub Discussions is not open yet (T039–T041). |
 | 0.7 | Official communication channels established | PARTIAL | Email active. Social media accounts require human action (T052). Official channels document created. |
 | 0.8 | Transparency and accountability framework in place | COMPLETE | Transparency report template, platform migration plans, phase0-decisions log, AI labeling in CoC and CONTRIBUTING |
@@ -50,13 +50,17 @@ Per SRS Section 13.1, Phase 0 is complete when:
 - [ ] All 8 Phase 0 deliverables are at COMPLETE status
 - [ ] At least 10 active contributors have registered (trigger for Phase 1)
 - [ ] All human-action tasks above are resolved
-- [ ] Readability check passes for all principle documents
-- [ ] Link check passes across all published content
+- [x] Readability check passes for all principle documents
+- [x] Link check passes across all published content
 - [ ] GitHub Discussions is active and documented as exportable
 
 ---
 
 ## Notes
 
-- The readability CI gate and link check CI gate are configured but have not yet run on a real PR. First PR against `main` will validate these workflows.
+- The readability and link checks ran for the first time on pull request #1 (2026-11-30) and passed. The website was deployed the same day.
 - Review of 2026-11-30: several items marked as done in March were found incomplete and were finished. The Code of Conduct, CONTRIBUTING.md and the README were written, and the readability, link and site-build checks were made to pass.
+
+---
+
+*This document was co-developed with AI Collaborators (Claude Sonnet 4.6 via GitHub Copilot; later edits: Claude Fable 5.2 via Claude Code). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

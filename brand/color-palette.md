@@ -53,3 +53,7 @@ Minimum contrast ratio: **4.5:1** for normal text, **3:1** for large text (18px+
 - The primary palette is intentionally minimal. A two-tone (black/white) identity is the strongest foundation — an accent color adds warmth but is not required for the symbol itself.
 - The symbol must never appear in the accent color alone — it is always `#111111` on light or `#FFFFFF` on dark.
 - The accent color is reserved for UI elements (links, buttons, highlights), not for the symbol.
+
+---
+
+*This document was co-developed with an AI Collaborator (Claude Opus 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

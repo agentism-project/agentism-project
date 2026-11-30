@@ -124,3 +124,7 @@ When the symbol appears alongside the project name:
 ## License
 
 All brand assets are licensed under [CC BY-SA 4.0](../LICENSE-docs). Trademark restrictions on the name and symbol still apply — see [TRADEMARK.md](../TRADEMARK.md).
+
+---
+
+*This document was co-developed with an AI Collaborator (Claude Opus 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*
