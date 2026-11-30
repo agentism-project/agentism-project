@@ -14,6 +14,8 @@ The easiest way to start. No technical knowledge required.
 2. Click the **Discussions** tab
 3. Browse existing conversations or start a new one
 
+If the repository does not show a **Discussions** tab yet, Discussions has not opened. Use email (Option 2) for now.
+
 You can ask questions, share ideas, give feedback on principle documents, and connect with other contributors. A GitHub account is free to create.
 
 ---
@@ -52,7 +54,7 @@ Every principle document and governance proposal benefits from plain-language re
 
 Documents available for review are marked **DRAFT** in their header. Find them in the [`principles/`](../../principles/) and [`governance/`](../../governance/) directories.
 
-Submit feedback by email or by opening a [Content Suggestion issue](../../.github/ISSUE_TEMPLATE/content-suggestion.md) on GitHub.
+Submit feedback by email or by opening a [Content Suggestion issue](https://github.com/agentism-project/agentism-project/issues) on GitHub.
 
 ---
 
@@ -81,5 +83,5 @@ If your contribution is not accepted, you will receive written feedback explaini
 
 ---
 
-*This document was co-developed with an AI Collaborator (Claude Sonnet 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*
+*This document was co-developed with AI Collaborators (Claude Sonnet 4.6 via GitHub Copilot; later edits: Claude Fable 5.2 via Claude Code). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*
 

@@ -12,12 +12,12 @@ This document tracks progress toward Phase 0 completion. Updated as deliverables
 
 | # | Deliverable | Status | Notes |
 |---|-------------|--------|-------|
-| 0.1 | SRS published and accessible | COMPLETE | All 14 sections in `SRS/`, untracked from .gitignore |
+| 0.1 | SRS published and accessible | NOT PUBLISHED | The SRS is written, but it is kept as an internal working document for now. Publishing it is pending a review. |
 | 0.2 | Repository restructured to match SRS Section 07.3 | COMPLETE | All directories created, structure matches spec |
 | 0.3 | Core principles published as DRAFT documents | COMPLETE | CP-001–CP-005 all created in `principles/` with FK target summaries |
 | 0.4 | Governance framework published | COMPLETE | roles.md, decision-making.md, proposals/TEMPLATE.md, 7 WG charters, phase0-decisions.md |
-| 0.5 | Hugo website deployed | IN PROGRESS | hugo.toml, layouts, CSS complete. Deploy workflow created. GitHub Pages setup requires human action. |
-| 0.6 | GitHub community infrastructure established | PARTIAL | Issue templates, PR template, CI workflows complete. GitHub Discussions requires human action (T039–T041). |
+| 0.5 | Hugo website deployed | IN PROGRESS | The site source is complete and builds with all its sections. It deploys once this content is merged into `main` and GitHub Pages is enabled. |
+| 0.6 | GitHub community infrastructure established | PARTIAL | Issue templates, PR template, CI workflows, Code of Conduct and CONTRIBUTING.md complete. GitHub Discussions is not open yet (T039–T041). |
 | 0.7 | Official communication channels established | PARTIAL | Email active. Social media accounts require human action (T052). Official channels document created. |
 | 0.8 | Transparency and accountability framework in place | COMPLETE | Transparency report template, platform migration plans, phase0-decisions log, AI labeling in CoC and CONTRIBUTING |
 
@@ -59,4 +59,4 @@ Per SRS Section 13.1, Phase 0 is complete when:
 ## Notes
 
 - The readability CI gate and link check CI gate are configured but have not yet run on a real PR. First PR against `main` will validate these workflows.
-- All task-completable items in tasks.md have been implemented as of 2026-03-05 (Phase 0 initial commit).
+- Review of 2026-11-30: several items marked as done in March were found incomplete and were finished. The Code of Conduct, CONTRIBUTING.md and the README were written, and the readability, link and site-build checks were made to pass.
