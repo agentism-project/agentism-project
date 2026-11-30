@@ -33,7 +33,7 @@ Each regional adaptation must:
 
 A template for creating regional adaptations is in the `templates/`
 subdirectory. See the full requirements in
-[SRS Section 10](../SRS/10-regional-adaptation.md).
+SRS Section 10 (an internal working document, not yet published).
 
 ## Transition Levels
 

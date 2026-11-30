@@ -31,7 +31,7 @@ Derived from SRS Section 6.8 requirements (CC-036 to CC-047):
 
 ### Conceptual Directions Explored
 
-Five conceptual directions were defined in the [brand-symbol-generation-prompt.md](brand-symbol-generation-prompt.md):
+Five conceptual directions were defined in the internal brand symbol generation prompt:
 
 1. **Circulation/flow** — prosperity that moves outward, not upward
 2. **Symbiosis** — two distinct elements creating a unified whole
@@ -95,7 +95,7 @@ A comparison between v13 (standard proportions) and v14 (bolder proportions) was
 
 ### Evaluation Scores
 
-Scored against the criteria from [brand-symbol-generation-prompt.md](brand-symbol-generation-prompt.md):
+Scored against the criteria from the internal brand symbol generation prompt:
 
 | Criterion | Weight | Score | Notes |
 |-----------|--------|-------|-------|

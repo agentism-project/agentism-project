@@ -5,6 +5,10 @@ This directory contains the five core principles of Agentism — the
 define what Agentism IS. They can only be changed through a supermajority
 vote (>80%) after a 60-day public discussion period.
 
+## Plain-Language Summary
+
+Agentism rests on five core principles that define what the project stands for. First, every person has a right to share in the wealth that autonomous agents create. Second, the transition to that kind of society must be planned collectively instead of being left to chance. Third, a person's dignity and identity must not depend on having a job. Fourth, the systems that govern autonomous agents must be transparent and accountable to the public. Fifth, each region can adapt these ideas to its own needs, as long as it respects the first four principles. All five principles are drafts during the current phase. They are deliberately difficult to change: any change requires more than 80% of the votes after 60 days of public discussion.
+
 ## The Five Core Principles
 
 | ID | Title | Summary | Status |
@@ -34,3 +38,7 @@ All principles are in **DRAFT** status during Phase 0. Community review
 and formal ratification are planned for Phase 1. If you have feedback,
 open a discussion in the [Governance](../governance/) category or submit
 a proposal using [governance/proposals/TEMPLATE.md](../governance/proposals/TEMPLATE.md).
+
+---
+
+*This document was co-developed with AI Collaborators (Claude Sonnet 4.6 via GitHub Copilot; Plain-Language Summary: Claude Fable 5.2 via Claude Code). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*
