@@ -33,3 +33,7 @@ Note: This group's scope is *external* governance design — governance of socie
 **Lead**: Not yet elected (Phase 1 election)
 **Members**: Open — any registered contributor may join
 **Minimum active membership**: 3 members to remain active working group
+
+---
+
+*This document was co-developed with an AI Collaborator (Claude Sonnet 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

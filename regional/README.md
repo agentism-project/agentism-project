@@ -54,3 +54,7 @@ the global framework. Regional adaptations are a Phase 1 deliverable.*
 
 To propose a regional adaptation, use the template in `templates/`
 and open a GitHub Discussion in your regional working group category.
+
+---
+
+*This document was co-developed with AI Collaborators (Claude Sonnet 4.6 via GitHub Copilot; later edits: Claude Fable 5.2 via Claude Code). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

@@ -4,7 +4,7 @@ A living glossary of key terms used in the Agentism project.
 Terms are added as they appear in project documents.
 
 If a term is missing or poorly defined, open a Content Suggestion issue
-or post in [GitHub Discussions](../README.md#discussions).
+or post in [GitHub Discussions](https://github.com/agentism-project/agentism-project#discussions).
 
 ---
 

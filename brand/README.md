@@ -34,3 +34,7 @@ PNG raster exports at standard sizes (16px, 32px, 64px, 128px, 256px, 512px, 102
 ## License
 
 Brand assets are licensed under CC BY-SA 4.0, same as all project content. However, the Agentism name and symbol are trademarks — see [TRADEMARK.md](../TRADEMARK.md) for usage restrictions.
+
+---
+
+*This document was co-developed with an AI Collaborator (Claude Opus 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

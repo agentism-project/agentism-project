@@ -51,7 +51,12 @@ This file documents all decisions made during Phase 0. In accordance with [GV-02
 **Scope**: AI assistance included: requirements analysis, spec drafting, content generation, structure design, and code generation. All content reviewed and approved by the Founder.
 **AI does not vote**: This disclosure does not grant the AI Collaborator any governance rights.
 **Made by**: Founder
+**Correction (2026-11-30)**: A review of the tool records showed that a second model, Claude Opus 4.6 (via GitHub Copilot), was also used during Phase 0. It was used for the SRS, the constitution and the specification, and later for `TRADEMARK.md` and the brand documents. Claude Sonnet 4.6 (via GitHub Copilot) wrote the first version of the other deliverable files. The label at the end of each document names the model used for it.
 
 ---
 
 *This log will be expanded as Phase 0 continues. When Phase 1 begins, this entire log will be opened for community review and any decision may be challenged through the standard proposal process.*
+
+---
+
+*This document was co-developed with AI Collaborators (Claude Sonnet 4.6 via GitHub Copilot; later edits: Claude Fable 5.2 via Claude Code). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

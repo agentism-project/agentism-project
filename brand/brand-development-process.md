@@ -10,7 +10,7 @@
 
 This document records the full process of developing the Agentism symbol, from initial exploration through final selection. It serves as a transparency artifact (CP-004) and a case study in human-AI collaboration for creative work.
 
-**Tools used**: AI image generation (concept exploration), AI code assistant (SVG creation, testing, analysis), human direction and final decision-making at every stage.
+**Tools used**: AI image generation (concept exploration), an AI code assistant (Claude Opus 4.6 via GitHub Copilot: SVG creation, testing, analysis, documentation), human direction and final decision-making at every stage.
 
 **Key outcome**: Logo v13 selected as the single official symbol. No multi-variant system needed — one SVG works at all sizes from favicon to billboard.
 
@@ -41,7 +41,7 @@ Five conceptual directions were defined in the internal brand symbol generation 
 
 ### AI Image Generation Phase
 
-Multiple AI image generation tools were used to explore visual concepts across all five directions. Generated images served as conceptual references — per CC-046, the final symbol must be original vector artwork, not an AI-generated raster image.
+Multiple AI image generation tools were used to explore visual concepts across all five directions. The specific tools were not recorded. Generated images served as conceptual references — per CC-046, the final symbol must be original vector artwork, not an AI-generated raster image.
 
 This exploration phase produced ~15+ concept variations, narrowed to 14 candidate directions through iterative refinement.
 
@@ -161,3 +161,7 @@ This artifact demonstrates a pattern of human-AI collaboration for creative work
 | Documentation | Approved process record | Wrote documentation, organized assets |
 
 **Key observation**: The AI initially recommended a dual-variant approach (v13 for large, v14 for favicon). The human correctly identified this as over-engineering — v13 works at all sizes, and maintaining two variants adds complexity without benefit. This is a case where human judgment about project context (Phase 0, solo founder) appropriately overruled a technically-plausible-but-unnecessary AI recommendation.
+
+---
+
+*This document was co-developed with AI Collaborators (Claude Opus 4.6 via GitHub Copilot; later edits: Claude Fable 5.2 via Claude Code). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*

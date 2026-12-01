@@ -17,3 +17,5 @@ assignees: ''
 
 ## Screenshots
 <!-- If applicable -->
+
+<!-- This template was co-developed with an AI Collaborator (Claude Sonnet 4.6 via GitHub Copilot). Reviewed and approved by the Founder. Per CP-004 and HAI-001. -->
