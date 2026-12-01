@@ -45,3 +45,11 @@
 {{- end -}}
 {{- return $title -}}
 {{- end -}}
+{{- /* A task list ("- [ ]" in the markdown) becomes checkboxes that have no name.
+       Name each one, so that a screen reader announces what its state means. */ -}}
+{{- define "partials/content.html" -}}
+{{- $html := .Content -}}
+{{- $html = replace $html `<input disabled="" type="checkbox">` `<input disabled="" type="checkbox" aria-label="Not done">` -}}
+{{- $html = replace $html `<input checked="" disabled="" type="checkbox">` `<input checked="" disabled="" type="checkbox" aria-label="Done">` -}}
+{{- return ($html | safeHTML) -}}
+{{- end -}}
