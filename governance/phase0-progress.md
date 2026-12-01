@@ -16,7 +16,7 @@ This document tracks progress toward Phase 0 completion. Updated as deliverables
 | 0.2 | Repository restructured to match SRS Section 07.3 | COMPLETE | All directories created, structure matches spec |
 | 0.3 | Core principles published as DRAFT documents | COMPLETE | CP-001–CP-005 all created in `principles/` with FK target summaries |
 | 0.4 | Governance framework published | COMPLETE | roles.md, decision-making.md, proposals/TEMPLATE.md, 7 WG charters, phase0-decisions.md |
-| 0.5 | Hugo website deployed | COMPLETE | Live at https://agentism-project.github.io/agentism-project/ since 2026-11-30. It is rebuilt when content is merged into `main`. The Lighthouse audit (T048) and the no-CSS/JS check (T049) are still pending. |
+| 0.5 | Hugo website deployed | COMPLETE | Live at https://agentism-project.github.io/agentism-project/ since 2026-11-30. It is rebuilt when content is merged into `main`. The Lighthouse audit (T048) and the check without CSS and JavaScript (T049) passed on 2026-12-02. See the notes below. |
 | 0.6 | GitHub community infrastructure established | PARTIAL | Issue templates, PR template, CI workflows, Code of Conduct and CONTRIBUTING.md complete. GitHub Discussions is not open yet (T039–T041). |
 | 0.7 | Official communication channels established | PARTIAL | Email active. Social media accounts require human action (T052). Official channels document created. |
 | 0.8 | Transparency and accountability framework in place | COMPLETE | Transparency report template, platform migration plans, phase0-decisions log, AI labeling in CoC and CONTRIBUTING |
@@ -33,8 +33,6 @@ These tasks cannot be automated and require manual action by the Founder:
 | T039 | Enable GitHub Discussions in repository Settings | P0 |
 | T040 | Post welcome message in GitHub Discussions (after T039) | P1 |
 | T041 | Verify GitHub Discussions export is possible (data portability) | P1 |
-| T048 | Run Lighthouse audit on deployed website (after T047 deploys) | P1 |
-| T049 | Verify site is accessible and readable without CSS/JS | P1 |
 | T050 | Create Open Collective account | P1 |
 | T052 | Create social media accounts (Twitter/X, Mastodon, LinkedIn) | P2 |
 | T054 | Set up Bitwarden Teams vault for credential management | P0 |
@@ -59,6 +57,7 @@ Per SRS Section 13.1, Phase 0 is complete when:
 ## Notes
 
 - The readability and link checks ran for the first time on pull request #1 (2026-11-30) and passed. The website was deployed the same day.
+- Website audit of 2026-12-02 (Lighthouse 13.6.0, all 28 pages, mobile profile): performance 99 to 100, best practices 100, SEO 100. Accessibility was 100 on 20 pages and 90 to 91 on 8 pages, where checklist boxes had no label. The site template now labels them. Every page loaded in under 2 seconds on a simulated 3G connection. The pages use no JavaScript, and they stay readable when the stylesheet does not load.
 - Review of 2026-11-30: several items marked as done in March were found incomplete and were finished. The Code of Conduct, CONTRIBUTING.md and the README were written, and the readability, link and site-build checks were made to pass.
 
 ---

@@ -23,7 +23,7 @@ This page lists the only official ways to contact the Agentism project. Today th
 
 | Resource | Location | Purpose |
 |----------|----------|---------|
-| Website | [To be set up in Phase 0] | Public-facing content, glossary, principles |
+| Website | https://agentism-project.github.io/agentism-project/ | Public-facing content, glossary, principles |
 | SRS | Internal working document, not yet published | Requirements specification for the project |
 
 ---
