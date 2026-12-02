@@ -44,7 +44,7 @@ The full reference, including the path for people who use Git, is in [CONTRIBUTI
 
 ## Discussions
 
-GitHub Discussions is the planned home for open conversation. If this repository shows a **Discussions** tab, start there. If it does not show one yet, write to the project email instead.
+Open conversation happens in [GitHub Discussions](https://github.com/agentism-project/agentism-project/discussions). Start with the welcome post, which is pinned at the top. If you do not have a GitHub account, write to the project email instead.
 
 ---
 

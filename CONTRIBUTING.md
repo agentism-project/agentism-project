@@ -37,7 +37,7 @@ Pick whichever is easiest for you.
 | **Issues** on GitHub | A free GitHub account | Reporting an error, suggesting content, submitting a proposal |
 | **Discussions** on GitHub | A free GitHub account | Open conversation and debate |
 
-**About Discussions:** GitHub Discussions is the planned home for open conversation. If the repository shows a **Discussions** tab, you can post there. If it does not show one yet, use email. Issues and Discussions both need a GitHub account; email does not.
+**About Discussions:** [GitHub Discussions](https://github.com/agentism-project/agentism-project/discussions) is the home for open conversation. Each working group has its own category there. Issues and Discussions both need a GitHub account; email does not.
 
 ### Sending an idea or feedback by email
 
