@@ -14,8 +14,6 @@ The easiest way to start. No technical knowledge required.
 2. Click the **Discussions** tab
 3. Browse existing conversations or start a new one
 
-If the repository does not show a **Discussions** tab yet, Discussions has not opened. Use email (Option 2) for now.
-
 You can ask questions, share ideas, give feedback on principle documents, and connect with other contributors. A GitHub account is free to create.
 
 ---

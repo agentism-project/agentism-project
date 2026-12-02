@@ -9,7 +9,7 @@ This document lists the official communication channels for the Agentism project
 
 ## Plain-Language Summary
 
-This page lists the only official ways to contact the Agentism project. Today there are two official channels: the GitHub repository and the project email address. If an account or a website is not listed on this page, it does not represent the project, even if it uses the Agentism name. Additional channels will open in later phases, and each one will be added to this page. The project will not close an official channel without giving at least 30 days of public notice and a clear migration path.
+This page lists the only official ways to contact the Agentism project. Today there are three official channels: the GitHub repository, its Discussions forum and the project email address. If an account or a website is not listed on this page, it does not represent the project, even if it uses the Agentism name. Additional channels will open in later phases, and each one will be added to this page. The project will not close an official channel without giving at least 30 days of public notice and a clear migration path.
 
 ## Primary Channels
 
@@ -17,7 +17,7 @@ This page lists the only official ways to contact the Agentism project. Today th
 |---------|--------------|---------|--------|
 | GitHub Repository | https://github.com/agentism-project/agentism-project | Canonical source of all documents, proposals, and governance records | Active |
 | Email | agentism.project@gmail.com | Direct contact, proposals, press inquiries | Active |
-| GitHub Discussions | [See repository] | Community discussion, Q&A, debate | Phase 1 |
+| GitHub Discussions | https://github.com/agentism-project/agentism-project/discussions | Community discussion, Q&A, debate | Active |
 
 ## Documentation
 
@@ -59,5 +59,5 @@ No official channel will be abandoned without:
 
 ---
 
-*This document was co-developed with AI Collaborators (Claude Sonnet 4.6 via GitHub Copilot; Plain-Language Summary: Claude Fable 5.2 via Claude Code). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*
+*This document was co-developed with AI Collaborators (Claude Sonnet 4.6 via GitHub Copilot; Plain-Language Summary and later edits: Claude Fable 5.2 via Claude Code). Reviewed and approved by the Founder. Per CP-004 and HAI-001.*
 
