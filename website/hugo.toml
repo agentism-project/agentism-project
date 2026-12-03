@@ -20,6 +20,10 @@ title = "Agentism"
   [[module.mounts]]
     source = "../content"
     target = "content"
+    excludeFiles = "manifesto/README.md"
+  [[module.mounts]]
+    source = "../content/manifesto/README.md"
+    target = "content/manifesto/_index.md"
   [[module.mounts]]
     source = "../principles"
     target = "content/principles"
@@ -70,6 +74,11 @@ title = "Agentism"
   name = "Principles"
   pageRef = "/principles"
   weight = 10
+
+[[menus.main]]
+  name = "Manifesto"
+  pageRef = "/manifesto"
+  weight = 15
 
 [[menus.main]]
   name = "Governance"
