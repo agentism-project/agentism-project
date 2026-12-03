@@ -32,7 +32,6 @@ These tasks cannot be automated and require manual action by the Founder:
 | T036 | Grant a second GitHub account admin access to the repository | P1 |
 | T054 | Set up Bitwarden Teams vault for credential management | P0 |
 | T055 | Verify MFA is enabled on all platform accounts | P0 |
-| T057 | Verify current monthly infrastructure costs under $50 limit | P0 |
 
 ---
 
@@ -65,7 +64,7 @@ Two exit criteria depend on other people. The Founder cannot complete them alone
 
 The project needs its first readers before it can have its first contributors. During Phase 0 the Founder will:
 
-1. Write the manifesto draft. It will be the main text for explaining the project to new readers.
+1. Write the manifesto draft. It is the main text for explaining the project to new readers. A first draft, version 0.1.0, has been on the [manifesto page](../content/manifesto/README.md) since 2026-12-03, and it is open for comments.
 2. Invite people from communities that already discuss the future of work and AI ethics. Direct invitations come before broad promotion.
 3. Ask each new reader for one small thing: to read one DRAFT principle and say what is unclear.
 
@@ -73,7 +72,9 @@ The project needs its first readers before it can have its first contributors. D
 
 ## Notes
 
-- Review of 2026-12-03: each deliverable was checked against its acceptance criteria. A [manifesto page](../content/manifesto/README.md) was added to the website. It says that the manifesto is in preparation, and it points to the principles. Social media accounts and the funding platform moved to Phase 1 (decision D-005 in the [decisions log](phase0-decisions.md)).
+- Infrastructure costs on 2026-12-03: none. The repository, the website, the automatic checks and GitHub Discussions run on GitHub's free plan, and the project email is a free account. The limit for Phase 0 is 50 US dollars per month.
+- A first draft of the manifesto (version 0.1.0) replaced the placeholder page on 2026-12-03.
+- Review of 2026-12-03: each deliverable was checked against its acceptance criteria. A [manifesto page](../content/manifesto/README.md) was added to the website. It said at first that the manifesto was in preparation, and it pointed to the principles. Social media accounts and the funding platform moved to Phase 1 (decision D-005 in the [decisions log](phase0-decisions.md)).
 - The readability and link checks ran for the first time on pull request #1 (2026-11-30) and passed. The website was deployed the same day.
 - GitHub Discussions opened on 2026-12-02. Its content can be exported as JSON through the GitHub API. This was tested the same day (T041), and the [platform migration plans](platform-migration-plans.md) describe the export.
 - Website audit of 2026-12-02 (Lighthouse 13.6.0, all 28 pages, mobile profile): performance 99 to 100, best practices 100, SEO 100. Accessibility was 100 on 20 pages and 90 to 91 on 8 pages, where checklist boxes had no label. The site template now labels them. Every page loaded in under 2 seconds on a simulated 3G connection. The pages use no JavaScript, and they stay readable when the stylesheet does not load.
