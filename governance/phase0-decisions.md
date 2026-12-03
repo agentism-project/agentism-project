@@ -55,6 +55,17 @@ This file documents all decisions made during Phase 0. In accordance with [GV-02
 
 ---
 
+### D-005 — Social Media Accounts and Funding Platform Moved to Phase 1
+
+**Date**: 2026-12-03
+**Decision**: The official social media accounts and the funding platform (Open Collective) will be set up in Phase 1, not in Phase 0. During Phase 0 the official channels are the GitHub repository, GitHub Discussions and the project email address.
+**Rationale**: The project has no contributors yet. These channels would have no audience to serve, and no second person to help run them. A funding platform should also have two administrators, and the project has one person until a Core Maintainer joins.
+**Effect**: The [progress tracker](phase0-progress.md) no longer lists these two items as Phase 0 tasks. The [official channels](../content/official-channels.md) page lists both as planned for Phase 1.
+**Dissent**: None recorded (sole decision-maker at this phase).
+**Made by**: Founder
+
+---
+
 *This log will be expanded as Phase 0 continues. When Phase 1 begins, this entire log will be opened for community review and any decision may be challenged through the standard proposal process.*
 
 ---
